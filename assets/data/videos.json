@@ -1,5 +1,18 @@
 [
   
+  [
+  {
+    "id": "2026-2027-mshsl-basketball-training-tape-1",
+    "title": "MSHSL Basketball Training Tape 1",
+    "description": "2026-27 MSHSL Training Tape 1. Watch on Arbiter for credit towards post season eligibility",
+    "publishedDate": "2026-12-14",
+    "category": ["MSHSL", "Basketball"],
+    "series": ["MSHSL Training Tapes"],
+    "thumbnail": "assets/images/video-catalog/2026-2027-mshsl-basketball-training-tape-1.png",
+    "sourceType": "youtube",
+    "video": "https://www.youtube.com/watch?v=VigMNk3JF6Y"
+  },
+  
   {
   "id": "2026 MSHSL Football Officiating Training Tape #7",
   "title": "2026 MSHSL Football Officiating Training Tape #7",
